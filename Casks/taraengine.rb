@@ -1,7 +1,7 @@
 # Rendered by tools/rendercask in tara-vision/taraengine at every release; edit the template there, not this file.
 cask "taraengine" do
-  version "0.5.1"
-  sha256 "7214bb53b67a0d2881682f3d6ab4f758f4817b82aee24a4638c22350fc023dd7"
+  version "0.6.0"
+  sha256 "e3716cc15b6e803185878176efc1e05792cacfeca799656f04b05eee090802af"
 
   url "https://github.com/tara-vision/taraengine/releases/download/v#{version}/taraengine-darwin-arm64"
   name "taraengine"
